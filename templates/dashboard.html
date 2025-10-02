@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CSA Central Station Dashboard</title>
+<style>
+ body{font-family:Arial,sans-serif;background:#f4f7fb;margin:0} header{background:#a30000;color:#fff;padding:20px;font-size:26px;font-weight:bold;text-align:center}
+ .container{max-width:1000px;margin:30px auto;padding:0 20px}.card{background:#fff;border-radius:8px;padding:20px;margin-bottom:20px;box-shadow:0 2px 5px rgba(0,0,0,.1)}
+ h2{margin-top:0;font-size:20px;border-bottom:2px solid #eee;padding-bottom:8px}.kv{font-size:16px;margin:4px 0}.ok{color:green}.fail{color:red}.small{font-size:14px;color:#555}
+ #eventLog{background:#111;color:#0f0;font-family:monospace;font-size:14px;height:250px;overflow-y:auto;padding:10px;border-radius:6px;white-space:pre-wrap}
+ .mono{font-family:monospace}
+</style>
+</head>
+<body>
+<header>CSA Central Station Dashboard</header>
+<div class="container">
+
+  <div class="card"><h2>System Status</h2><div id="systemStatus" class="kv">Loading...</div></div>
+  <div class="card"><h2>Telemetry</h2><div id="telemetry" class="kv">Loading...</div></div>
+  <div class="card"><h2>Connectivity</h2><div id="connectivity" class="kv">Loading...</div></div>
+
+  <div class="card">
+    <h2>Device Info (Inseego API)</h2>
+    <div id="deviceInfo" class="kv mono">Loading...</div>
+    <div id="simExtra" class="kv small mono"></div>
+  </div>
+
+  <div class="card">
+    <h2>Modem (Legacy Endpoint)</h2>
+    <div id="modem" class="kv">Loading...</div>
+  </div>
+
+  <div class="card">
+    <h2>Event Log</h2>
+    <div id="eventLog">Loading...</div>
+  </div>
+
+</div>
+<div style="text-align:center;margin:20px 0;color:#777;font-size:14px;">CSA Service v1.0.0 — Made in USA</div>
+
+<script>
+async function loadStatus(){
+  try{const r=await fetch('/api/status');const j=await r.json();
+    const up=Math.floor((j.uptime_s||0)/60);
+    const tempObj=j.temps||{}; const cpuT=(tempObj.cpu_thermal&&tempObj.cpu_thermal[0]&&tempObj.cpu_thermal[0].current)!=null?tempObj.cpu_thermal[0].current.toFixed(2)+'°C':'-';
+    document.getElementById('systemStatus').innerHTML=`<span class='ok'>✅ CSA Online</span><br>Hostname: ${j.hostname}<br>Uptime: ${up} min`;
+    document.getElementById('telemetry').innerHTML=`CPU: ${j.cpu_percent}% • Mem: ${j.mem?.percent}% • Temp: ${cpuT}`;
+  }catch{document.getElementById('systemStatus').innerHTML="<span class='fail'>❌ Offline</span>";}
+}
+async function loadConn(){
+  try{const r=await fetch('/api/connectivity');const j=await r.json();
+    document.getElementById('connectivity').innerHTML=
+      `Active: ${j.active||'-'}<br>Reachable: ${j.reachable?'<span class="ok">Yes</span>':'<span class="fail">No</span>'}<br>
+       Telnyx: ${j.targets?.['https://api.telnyx.com/health']?'<span class="ok">Online</span>':'<span class="fail">Offline</span>'}`;
+  }catch{document.getElementById('connectivity').innerHTML="<span class='fail'>Connectivity data unavailable.</span>";}
+}
+async function loadDeviceInfo(){
+  try{
+    const r=await fetch('/api/device_info'); const j=await r.json();
+    const sim1=j.sim1||{}; const sim2=j.sim2||{};
+    const act = j.active_sim_slot ? ('SIM'+j.active_sim_slot) : '-';
+    document.getElementById('deviceInfo').innerHTML =
+      `IMEI: ${j.imei||'-'}  |  Carrier: ${j.carrier||'-'}  |  IP: ${j.public_ip||'-'}  |  Signal: ${j.signal_dbm??'-'} dBm  |  RAT: ${j.rat||'-'}  |  Status: ${j.connection_status||'-'}<br>
+       SIM1: ICCID=${sim1.iccid||'-'} Carrier=${sim1.carrier||'-'} Active=${sim1.active===true?'Yes':'No'}<br>
+       SIM2: ICCID=${sim2.iccid||'-'} Carrier=${sim2.carrier||'-'} Active=${sim2.active===true?'Yes':'No'}<br>
+       Active SIM: ${act}  •  Firmware: ${j.firmware_version||'-'}  •  Last Seen: ${j.last_seen_utc||'-'}`;
+  }catch{document.getElementById('deviceInfo').innerText="Failed to load device info.";}
+}
+async function loadSimExtra(){
+  try{
+    const r=await fetch('/api/sim_status'); const s=await r.json();
+    const lastFail = s.last_failover_utc || '-';
+    const baseI = s.baseline_iccid || '-';
+    const baseC = s.baseline_carrier || '-';
+    document.getElementById('simExtra').innerText =
+      `Baseline ICCID: ${baseI} (Carrier: ${baseC}) • Last Failover: ${lastFail}`;
+  }catch{
+    document.getElementById('simExtra').innerText = "";
+  }
+}
+async function loadModem(){
+  try{const r=await fetch('/api/modem'); const j=await r.json();
+    document.getElementById('modem').innerHTML =
+      `Carrier: ${j.carrier||'-'} • Signal: ${j.signal_dbm??'-'} dBm • Status: ${j.connected?'✅ Connected':'❌ Disconnected'} • IP: ${j.public_ip||'-'}`;
+  }catch{document.getElementById('modem').innerHTML="<span class='fail'>Modem data unavailable.</span>";}
+}
+async function loadEvents(){
+  try{const r=await fetch('/api/events'); const j=await r.json();
+      const el=document.getElementById('eventLog'); el.innerHTML=j.map(ev=>`${ev.ts} — ${ev.type} — ${JSON.stringify(ev.data)}`).join("\n");
+      el.scrollTop=el.scrollHeight;
+  }catch{document.getElementById('eventLog').innerText="Failed to load event log.";}
+}
+function tick(){loadStatus();loadConn();loadDeviceInfo();loadSimExtra();loadModem();loadEvents();}
+tick(); setInterval(tick, 5000);
+</script>
+</body></html>

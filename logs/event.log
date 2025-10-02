@@ -1,0 +1,111 @@
+{"ts": "2025-10-02T17:26:09.769059Z", "type": "startup", "data": {"detail": "extended", "port": 8080}}
+{"ts": "2025-10-02T17:26:09.769971Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:26:09.770490Z", "type": "modem", "data": {"ok": true, "carrier": "T-Mobile", "signal_dbm": -65, "public_ip": null}}
+{"ts": "2025-10-02T17:27:09.772296Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:28:09.772573Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:29:09.772861Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:30:09.773131Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:31:09.771864Z", "type": "modem", "data": {"ok": true, "carrier": "T-Mobile", "signal_dbm": -65, "public_ip": null}}
+{"ts": "2025-10-02T17:31:09.773379Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:32:09.773592Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:33:09.773860Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:34:09.774122Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:35:09.774392Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:36:09.772150Z", "type": "modem", "data": {"ok": true, "carrier": "T-Mobile", "signal_dbm": -65, "public_ip": null}}
+{"ts": "2025-10-02T17:36:09.774634Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:37:09.774849Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:38:09.775114Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:39:09.775375Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:40:09.775646Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:41:09.772433Z", "type": "modem", "data": {"ok": true, "carrier": "T-Mobile", "signal_dbm": -65, "public_ip": null}}
+{"ts": "2025-10-02T17:41:09.775893Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:42:09.776106Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:43:09.776366Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:44:09.776637Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:45:09.776921Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:46:09.772732Z", "type": "modem", "data": {"ok": true, "carrier": "T-Mobile", "signal_dbm": -65, "public_ip": null}}
+{"ts": "2025-10-02T17:46:09.777163Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:47:09.777372Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:48:09.777642Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:49:09.777915Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:50:09.778191Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:51:09.773010Z", "type": "modem", "data": {"ok": true, "carrier": "T-Mobile", "signal_dbm": -65, "public_ip": null}}
+{"ts": "2025-10-02T17:51:09.778433Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:52:09.778648Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:53:09.778922Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:54:09.779186Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:55:09.779455Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:56:09.773294Z", "type": "modem", "data": {"ok": true, "carrier": "T-Mobile", "signal_dbm": -65, "public_ip": null}}
+{"ts": "2025-10-02T17:56:09.779701Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:57:09.779913Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:58:09.780182Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T17:59:09.780453Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:00:09.780728Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:01:09.773573Z", "type": "modem", "data": {"ok": true, "carrier": "T-Mobile", "signal_dbm": -65, "public_ip": null}}
+{"ts": "2025-10-02T18:01:09.780969Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:02:09.781175Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:03:09.781440Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:04:09.781708Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:05:09.781972Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:06:09.773918Z", "type": "modem", "data": {"ok": true, "carrier": "T-Mobile", "signal_dbm": -65, "public_ip": null}}
+{"ts": "2025-10-02T18:06:09.782207Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:07:09.782411Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:08:09.782665Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:09:09.782914Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:10:09.783183Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:11:09.774199Z", "type": "modem", "data": {"ok": true, "carrier": "T-Mobile", "signal_dbm": -65, "public_ip": null}}
+{"ts": "2025-10-02T18:11:09.783432Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:12:09.783646Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:13:09.783915Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:14:09.784179Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:15:09.784451Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:16:09.774475Z", "type": "modem", "data": {"ok": true, "carrier": "T-Mobile", "signal_dbm": -65, "public_ip": null}}
+{"ts": "2025-10-02T18:16:09.784697Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:17:09.784922Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:18:09.785188Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:19:09.785453Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:20:09.785721Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:21:09.774762Z", "type": "modem", "data": {"ok": true, "carrier": "T-Mobile", "signal_dbm": -65, "public_ip": null}}
+{"ts": "2025-10-02T18:21:09.785967Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:22:09.786172Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:23:09.786438Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:24:09.786704Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:25:09.786973Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:26:09.775053Z", "type": "modem", "data": {"ok": true, "carrier": "T-Mobile", "signal_dbm": -65, "public_ip": null}}
+{"ts": "2025-10-02T18:26:09.787216Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:27:09.787428Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:28:09.787695Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:29:09.787957Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:30:09.788225Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:31:09.775332Z", "type": "modem", "data": {"ok": true, "carrier": "T-Mobile", "signal_dbm": -65, "public_ip": null}}
+{"ts": "2025-10-02T18:31:09.788470Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:32:09.788682Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:33:09.788964Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:34:09.789239Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:35:09.789511Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:36:09.775617Z", "type": "modem", "data": {"ok": true, "carrier": "T-Mobile", "signal_dbm": -65, "public_ip": null}}
+{"ts": "2025-10-02T18:36:09.789751Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:37:09.789961Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:38:09.790232Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:39:09.790503Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:40:09.790772Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:41:09.775907Z", "type": "modem", "data": {"ok": true, "carrier": "T-Mobile", "signal_dbm": -65, "public_ip": null}}
+{"ts": "2025-10-02T18:41:09.791025Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:42:09.791239Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:43:09.791507Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:44:09.791781Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:45:09.792053Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:46:09.776197Z", "type": "modem", "data": {"ok": true, "carrier": "T-Mobile", "signal_dbm": -65, "public_ip": null}}
+{"ts": "2025-10-02T18:46:09.792303Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:47:09.792516Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:48:09.792790Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:49:09.793065Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:50:09.793327Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:51:09.776484Z", "type": "modem", "data": {"ok": true, "carrier": "T-Mobile", "signal_dbm": -65, "public_ip": null}}
+{"ts": "2025-10-02T18:51:09.793574Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:52:09.793790Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:53:09.794071Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:54:09.794344Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:55:09.794622Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}
+{"ts": "2025-10-02T18:56:09.776789Z", "type": "modem", "data": {"ok": true, "carrier": "T-Mobile", "signal_dbm": -65, "public_ip": null}}
+{"ts": "2025-10-02T18:56:09.794874Z", "type": "connectivity", "data": {"active": "wlan0", "reachable": true, "targets": {"https://api.telnyx.com/health": true, "https://example.com/": true}}}

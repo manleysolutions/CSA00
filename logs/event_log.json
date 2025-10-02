@@ -1,0 +1,5290 @@
+[
+  {
+    "ts": "2025-10-02T18:56:28.055213Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:09.689006Z",
+    "type": "startup",
+    "data": {
+      "detail": "extended",
+      "port": 8080
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:09.689312Z",
+    "type": "startup",
+    "data": {
+      "detail": "extended",
+      "port": 8080
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:09.690870Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:10.204112Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:10.204652Z",
+    "type": "modem_retry",
+    "data": {
+      "attempt": 1
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:10.468724Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431430
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:15.758440Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:15.759160Z",
+    "type": "modem_retry",
+    "data": {
+      "attempt": 2
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:16.191879Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:16.591019Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431436
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:18.498131Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:18.593079Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431438
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:21.280329Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:21.282732Z",
+    "type": "modem_retry",
+    "data": {
+      "attempt": 3
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:23.337950Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:23.561153Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431443
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:26.285574Z",
+    "type": "modem_api_failover",
+    "data": {
+      "message": "API failed after 3 attempts, will retry in 30 min"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:28.626951Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:28.643015Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431448
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:33.495932Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:33.843209Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431453
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:38.348960Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:38.633151Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431458
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:43.326363Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:43.647279Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431463
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:48.315081Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:48.530113Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431468
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:53.417879Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:53.595984Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431473
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:58.351886Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:57:58.603180Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431478
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:03.359702Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:03.581389Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431483
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:08.340911Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:08.613305Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431488
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:09.693541Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:11.053159Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431491
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:13.573152Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:13.594497Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431493
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:18.360345Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:18.529264Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431498
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:23.376615Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:23.649466Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431503
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:28.355250Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:28.634510Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431508
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:33.373930Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:33.675551Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431513
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:38.335359Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:38.665473Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431518
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:43.337208Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:43.611554Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431523
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:48.342443Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:48.540442Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431528
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:53.322599Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:53.593553Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431533
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:58.334786Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:58:58.735492Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431538
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:03.534651Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:03.863464Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431543
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:08.368525Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:08.652207Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431548
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:09.694800Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:11.602295Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431551
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:13.317042Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:13.576314Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431553
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:18.355632Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:18.677553Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431558
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:24.169869Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:24.413720Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431564
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:29.219521Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:29.417452Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431569
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:34.180871Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:34.482099Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431574
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:39.375889Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:39.547946Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431579
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:44.385631Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431584
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:44.398840Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:49.286790Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:49.556090Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431589
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:54.473085Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:54.725898Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431594
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:59.190842Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T18:59:59.439812Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431599
+    }
+  },
+  {
+    "ts": "2025-10-02T19:00:04.237797Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:00:04.515670Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431604
+    }
+  },
+  {
+    "ts": "2025-10-02T19:00:09.177799Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:00:09.376093Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431609
+    }
+  },
+  {
+    "ts": "2025-10-02T19:00:09.696502Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:00:12.155871Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431612
+    }
+  },
+  {
+    "ts": "2025-10-02T19:00:14.217053Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:00:14.471763Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431614
+    }
+  },
+  {
+    "ts": "2025-10-02T19:00:19.183038Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:00:19.443874Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431619
+    }
+  },
+  {
+    "ts": "2025-10-02T19:01:07.541287Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:01:07.788053Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431667
+    }
+  },
+  {
+    "ts": "2025-10-02T19:01:09.698680Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:01:12.846453Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431672
+    }
+  },
+  {
+    "ts": "2025-10-02T19:02:07.501104Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:02:07.834053Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431727
+    }
+  },
+  {
+    "ts": "2025-10-02T19:02:09.701028Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:02:13.373881Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431733
+    }
+  },
+  {
+    "ts": "2025-10-02T19:03:07.553007Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:03:07.667812Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431787
+    }
+  },
+  {
+    "ts": "2025-10-02T19:03:09.703434Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:03:14.091897Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431794
+    }
+  },
+  {
+    "ts": "2025-10-02T19:04:07.609945Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:04:07.716961Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431847
+    }
+  },
+  {
+    "ts": "2025-10-02T19:04:09.705975Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:04:14.725441Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431854
+    }
+  },
+  {
+    "ts": "2025-10-02T19:05:07.440835Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:05:07.606664Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431907
+    }
+  },
+  {
+    "ts": "2025-10-02T19:05:09.708544Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:05:15.249569Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431915
+    }
+  },
+  {
+    "ts": "2025-10-02T19:06:07.390664Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:06:07.457509Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431967
+    }
+  },
+  {
+    "ts": "2025-10-02T19:06:09.711214Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:06:15.883750Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759431975
+    }
+  },
+  {
+    "ts": "2025-10-02T19:07:07.889310Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:07:08.197442Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432028
+    }
+  },
+  {
+    "ts": "2025-10-02T19:07:09.713980Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:07:16.613577Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432036
+    }
+  },
+  {
+    "ts": "2025-10-02T19:08:07.468587Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:08:07.723583Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432087
+    }
+  },
+  {
+    "ts": "2025-10-02T19:08:09.716834Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:08:17.179703Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432097
+    }
+  },
+  {
+    "ts": "2025-10-02T19:09:07.381880Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432147
+    }
+  },
+  {
+    "ts": "2025-10-02T19:09:07.386380Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:09:09.719702Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:09:17.866442Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432157
+    }
+  },
+  {
+    "ts": "2025-10-02T19:10:07.228468Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:10:07.573266Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432207
+    }
+  },
+  {
+    "ts": "2025-10-02T19:10:09.722666Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:10:18.593364Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432218
+    }
+  },
+  {
+    "ts": "2025-10-02T19:11:07.385430Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:11:07.475229Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432267
+    }
+  },
+  {
+    "ts": "2025-10-02T19:11:09.725585Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:11:19.691368Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432279
+    }
+  },
+  {
+    "ts": "2025-10-02T19:12:07.470925Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:12:07.672284Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432327
+    }
+  },
+  {
+    "ts": "2025-10-02T19:12:09.727842Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:12:20.371094Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432340
+    }
+  },
+  {
+    "ts": "2025-10-02T19:13:07.937195Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432387
+    }
+  },
+  {
+    "ts": "2025-10-02T19:13:07.942809Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:13:09.731052Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:13:20.959052Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432400
+    }
+  },
+  {
+    "ts": "2025-10-02T19:14:07.394022Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:14:07.463101Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432447
+    }
+  },
+  {
+    "ts": "2025-10-02T19:14:09.734374Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:14:21.683067Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432461
+    }
+  },
+  {
+    "ts": "2025-10-02T19:15:07.460022Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:15:07.704940Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432507
+    }
+  },
+  {
+    "ts": "2025-10-02T19:15:09.737745Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:15:22.294999Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432522
+    }
+  },
+  {
+    "ts": "2025-10-02T19:16:07.302052Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:16:07.642776Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432567
+    }
+  },
+  {
+    "ts": "2025-10-02T19:16:09.741180Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:16:22.929153Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432582
+    }
+  },
+  {
+    "ts": "2025-10-02T19:17:07.464961Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:17:07.693953Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432627
+    }
+  },
+  {
+    "ts": "2025-10-02T19:17:09.744621Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:17:23.558907Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432643
+    }
+  },
+  {
+    "ts": "2025-10-02T19:18:07.508997Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:18:07.541878Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432687
+    }
+  },
+  {
+    "ts": "2025-10-02T19:18:09.748204Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:18:24.340854Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432704
+    }
+  },
+  {
+    "ts": "2025-10-02T19:19:07.445894Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:19:07.564568Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432747
+    }
+  },
+  {
+    "ts": "2025-10-02T19:19:09.751851Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:19:24.997793Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432764
+    }
+  },
+  {
+    "ts": "2025-10-02T19:20:07.390721Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:20:07.590663Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432807
+    }
+  },
+  {
+    "ts": "2025-10-02T19:20:09.755601Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:20:25.908647Z",
+    "type": "connectivity",
+    "data": {
+      "active": "wlan0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432825
+    }
+  },
+  {
+    "ts": "2025-10-02T19:20:53.566103Z",
+    "type": "shutdown",
+    "data": {
+      "signal": 15
+    }
+  },
+  {
+    "ts": "2025-10-02T19:20:53.816795Z",
+    "type": "startup",
+    "data": {
+      "detail": "extended",
+      "port": 8080
+    }
+  },
+  {
+    "ts": "2025-10-02T19:20:53.819147Z",
+    "type": "startup",
+    "data": {
+      "detail": "extended",
+      "port": 8080
+    }
+  },
+  {
+    "ts": "2025-10-02T19:20:53.824293Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:20:54.329957Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:20:54.332444Z",
+    "type": "modem_retry",
+    "data": {
+      "attempt": 1
+    }
+  },
+  {
+    "ts": "2025-10-02T19:20:54.438086Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432854
+    }
+  },
+  {
+    "ts": "2025-10-02T19:20:56.715025Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:20:56.982180Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432856
+    }
+  },
+  {
+    "ts": "2025-10-02T19:20:58.117999Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:20:58.376783Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432858
+    }
+  },
+  {
+    "ts": "2025-10-02T19:20:59.012534Z",
+    "type": "inseego_api_error",
+    "data": {
+      "error": "404 <!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,minimum-sca"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:20:59.652510Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:20:59.656676Z",
+    "type": "modem_retry",
+    "data": {
+      "attempt": 2
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:03.419991Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:03.610675Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432863
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:05.207926Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:05.212230Z",
+    "type": "modem_retry",
+    "data": {
+      "attempt": 3
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:07.090476Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:07.271627Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432867
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:10.216706Z",
+    "type": "modem_api_failover",
+    "data": {
+      "message": "API failed after 3 attempts, will retry in 30 min"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:12.508222Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:12.538047Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:12.764744Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432872
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:12.770796Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432872
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:17.580082Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:17.798996Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432877
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:23.224053Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:23.470780Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432883
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:28.191502Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:28.490670Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432888
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:33.178495Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:33.397723Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432893
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:38.185568Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:38.445715Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432898
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:43.256505Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:43.526829Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432903
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:48.212253Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:49.124842Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432909
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:53.342219Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:53.614859Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432913
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:53.830633Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:54.944703Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432914
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:58.480796Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:21:58.617556Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432918
+    }
+  },
+  {
+    "ts": "2025-10-02T19:22:03.387191Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:22:03.457628Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432923
+    }
+  },
+  {
+    "ts": "2025-10-02T19:22:04.117031Z",
+    "type": "inseego_api_error",
+    "data": {
+      "error": "404 <!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,minimum-sca"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:22:08.228549Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:22:08.550689Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432928
+    }
+  },
+  {
+    "ts": "2025-10-02T19:22:13.295966Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:22:13.536832Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432933
+    }
+  },
+  {
+    "ts": "2025-10-02T19:22:18.440515Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:22:18.616922Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432938
+    }
+  },
+  {
+    "ts": "2025-10-02T19:22:53.835232Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:22:55.534728Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432975
+    }
+  },
+  {
+    "ts": "2025-10-02T19:23:07.365668Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:23:07.504709Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759432987
+    }
+  },
+  {
+    "ts": "2025-10-02T19:23:09.010045Z",
+    "type": "inseego_api_error",
+    "data": {
+      "error": "404 <!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,minimum-sca"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:23:53.840122Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:23:56.169862Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433036
+    }
+  },
+  {
+    "ts": "2025-10-02T19:24:07.207883Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:24:07.442618Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433047
+    }
+  },
+  {
+    "ts": "2025-10-02T19:24:14.177611Z",
+    "type": "inseego_api_error",
+    "data": {
+      "error": "404 <!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,minimum-sca"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:24:53.845090Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:24:56.855401Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433096
+    }
+  },
+  {
+    "ts": "2025-10-02T19:25:07.435501Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:25:07.616567Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433107
+    }
+  },
+  {
+    "ts": "2025-10-02T19:25:19.092737Z",
+    "type": "inseego_api_error",
+    "data": {
+      "error": "404 <!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,minimum-sca"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:25:53.850131Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:25:57.448496Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433157
+    }
+  },
+  {
+    "ts": "2025-10-02T19:26:07.168232Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:26:07.411525Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433167
+    }
+  },
+  {
+    "ts": "2025-10-02T19:26:24.475573Z",
+    "type": "inseego_api_error",
+    "data": {
+      "error": "404 <!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,minimum-sca"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:26:53.855377Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:26:58.390498Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433218
+    }
+  },
+  {
+    "ts": "2025-10-02T19:27:07.223371Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:27:07.442457Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433227
+    }
+  },
+  {
+    "ts": "2025-10-02T19:27:29.902413Z",
+    "type": "inseego_api_error",
+    "data": {
+      "error": "404 <!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,minimum-sca"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:27:53.860589Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:27:59.049300Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433279
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:07.254405Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:07.463522Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433287
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:35.397855Z",
+    "type": "inseego_api_error",
+    "data": {
+      "error": "404 <!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,minimum-sca"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:44.885311Z",
+    "type": "shutdown",
+    "data": {
+      "signal": 15
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:45.129766Z",
+    "type": "startup",
+    "data": {
+      "detail": "extended",
+      "port": 8080
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:45.133003Z",
+    "type": "startup",
+    "data": {
+      "detail": "extended",
+      "port": 8080
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:45.137583Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:45.442210Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:45.445629Z",
+    "type": "modem_retry",
+    "data": {
+      "attempt": 1
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:45.749339Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433325
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:47.370382Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:47.527636Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433327
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:47.884615Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:48.359533Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433328
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:48.499473Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:48.589635Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433328
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:49.019229Z",
+    "type": "inseego_api_error",
+    "data": {
+      "error": "404 <!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,minimum-scale=1,initial-scale=1\"><link href=\"/style"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:50.746244Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:50.752068Z",
+    "type": "modem_retry",
+    "data": {
+      "attempt": 2
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:53.364132Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:53.642519Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433333
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:55.964913Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:56.059364Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:56.064835Z",
+    "type": "modem_retry",
+    "data": {
+      "attempt": 3
+    }
+  },
+  {
+    "ts": "2025-10-02T19:28:56.282469Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433336
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:00.998376Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:01.072523Z",
+    "type": "modem_api_failover",
+    "data": {
+      "message": "API failed after 3 attempts, will retry in 30 min"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:01.304394Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433341
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:06.285534Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:06.458584Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433346
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:11.209466Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:11.470421Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433351
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:16.345619Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:16.704524Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433356
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:21.205290Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:21.524381Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433361
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:26.256414Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:26.620397Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433366
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:31.423531Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:31.614665Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433371
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:36.298379Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:36.504559Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433376
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:41.518414Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:41.730778Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433381
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:45.146267Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:46.190522Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:46.300841Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433386
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:46.508853Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433386
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:51.213934Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:51.413093Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433391
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:52.656190Z",
+    "type": "inseego_api_error",
+    "data": {
+      "error": "404 <!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,minimum-scale=1,initial-scale=1\"><link href=\"/style"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:56.203221Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:29:56.431095Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433396
+    }
+  },
+  {
+    "ts": "2025-10-02T19:30:01.372457Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:30:01.621154Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433401
+    }
+  },
+  {
+    "ts": "2025-10-02T19:30:07.214283Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:30:07.459293Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433407
+    }
+  },
+  {
+    "ts": "2025-10-02T19:30:45.152404Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:30:47.125673Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433447
+    }
+  },
+  {
+    "ts": "2025-10-02T19:30:56.571757Z",
+    "type": "inseego_api_error",
+    "data": {
+      "error": "404 <!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,minimum-scale=1,initial-scale=1\"><link href=\"/style"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:31:07.559899Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433467
+    }
+  },
+  {
+    "ts": "2025-10-02T19:31:09.008279Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:31:45.158821Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:31:47.826797Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433507
+    }
+  },
+  {
+    "ts": "2025-10-02T19:32:00.344243Z",
+    "type": "inseego_api_error",
+    "data": {
+      "error": "404 <!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,minimum-scale=1,initial-scale=1\"><link href=\"/style"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:32:07.292090Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:32:07.471658Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433527
+    }
+  },
+  {
+    "ts": "2025-10-02T19:32:45.165322Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:32:48.833692Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433568
+    }
+  },
+  {
+    "ts": "2025-10-02T19:33:04.284456Z",
+    "type": "inseego_api_error",
+    "data": {
+      "error": "404 <!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,minimum-scale=1,initial-scale=1\"><link href=\"/style"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:33:07.225342Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:33:07.504474Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433587
+    }
+  },
+  {
+    "ts": "2025-10-02T19:33:45.171866Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:33:49.675234Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433629
+    }
+  },
+  {
+    "ts": "2025-10-02T19:34:07.162602Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:34:07.467738Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433647
+    }
+  },
+  {
+    "ts": "2025-10-02T19:34:08.418320Z",
+    "type": "inseego_api_error",
+    "data": {
+      "error": "404 <!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,minimum-scale=1,initial-scale=1\"><link href=\"/style"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:34:45.178553Z",
+    "type": "heartbeat",
+    "data": {
+      "detail": "extended",
+      "interval_s": 60
+    }
+  },
+  {
+    "ts": "2025-10-02T19:34:50.796826Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759433690
+    }
+  },
+  {
+    "ts": "2025-10-02T19:34:59.651468Z",
+    "type": "shutdown",
+    "data": {
+      "signal": 15
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:09.045884Z",
+    "type": "startup",
+    "data": {
+      "detail": "CSA Central Station Appliance startup",
+      "port": 8080
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:09.049949Z",
+    "type": "startup",
+    "data": {
+      "detail": "CSA Central Station Appliance startup",
+      "port": 8080
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:09.065033Z",
+    "type": "sim_monitor",
+    "data": {
+      "status": "no_active_sim"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:09.962052Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:09.966284Z",
+    "type": "modem_retry",
+    "data": {
+      "attempt": 1
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:10.065437Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434490
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:12.068346Z",
+    "type": "shutdown",
+    "data": {
+      "signal": 15
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:12.325268Z",
+    "type": "startup",
+    "data": {
+      "detail": "CSA Central Station Appliance startup",
+      "port": 8080
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:12.329378Z",
+    "type": "startup",
+    "data": {
+      "detail": "CSA Central Station Appliance startup",
+      "port": 8080
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:12.359567Z",
+    "type": "sim_monitor",
+    "data": {
+      "status": "no_active_sim"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:12.692293Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:12.696625Z",
+    "type": "modem_retry",
+    "data": {
+      "attempt": 1
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:12.929032Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434492
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:16.458928Z",
+    "type": "inseego_api_error",
+    "data": {
+      "error": "404 <!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,minimum-scale=1,initial-scale=1\"><link href=\"/style"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:16.925758Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:17.241913Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434497
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:18.008473Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:18.015429Z",
+    "type": "modem_retry",
+    "data": {
+      "attempt": 2
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:21.918663Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:22.312095Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434502
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:23.328819Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:23.335777Z",
+    "type": "modem_retry",
+    "data": {
+      "attempt": 3
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:26.990624Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:27.244207Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434507
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:28.666887Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:28.673975Z",
+    "type": "modem_retry",
+    "data": {
+      "attempt": 4
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:32.299406Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:32.461962Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434512
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:33.993919Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:34.002278Z",
+    "type": "modem_retry",
+    "data": {
+      "attempt": 5
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:37.405861Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:37.583989Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434517
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:39.013782Z",
+    "type": "modem_api_failover",
+    "data": {
+      "message": "API failed after 5 attempts, will retry in 15 min"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:42.218757Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:42.507831Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434522
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:47.432792Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:47.699990Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434527
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:52.218707Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:52.478107Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434532
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:57.245159Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:48:57.449908Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434537
+    }
+  },
+  {
+    "ts": "2025-10-02T19:49:02.228984Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:49:02.448208Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434542
+    }
+  },
+  {
+    "ts": "2025-10-02T19:49:07.525082Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:49:07.568176Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434547
+    }
+  },
+  {
+    "ts": "2025-10-02T19:49:12.217720Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:49:12.497950Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434552
+    }
+  },
+  {
+    "ts": "2025-10-02T19:49:13.518305Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434553
+    }
+  },
+  {
+    "ts": "2025-10-02T19:49:17.279381Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:49:17.602095Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434557
+    }
+  },
+  {
+    "ts": "2025-10-02T19:49:22.229848Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:49:22.470268Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434562
+    }
+  },
+  {
+    "ts": "2025-10-02T19:49:27.212073Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:49:27.356035Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434567
+    }
+  },
+  {
+    "ts": "2025-10-02T19:50:07.234119Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:50:07.409129Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434607
+    }
+  },
+  {
+    "ts": "2025-10-02T19:50:14.143163Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434614
+    }
+  },
+  {
+    "ts": "2025-10-02T19:51:07.298740Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:51:07.497156Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434667
+    }
+  },
+  {
+    "ts": "2025-10-02T19:51:14.743252Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434674
+    }
+  },
+  {
+    "ts": "2025-10-02T19:52:07.597228Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:52:07.609188Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434727
+    }
+  },
+  {
+    "ts": "2025-10-02T19:52:15.345162Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434735
+    }
+  },
+  {
+    "ts": "2025-10-02T19:53:07.787321Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434787
+    }
+  },
+  {
+    "ts": "2025-10-02T19:53:07.805497Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:53:12.378698Z",
+    "type": "sim_monitor",
+    "data": {
+      "status": "no_active_sim"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:53:15.957390Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434795
+    }
+  },
+  {
+    "ts": "2025-10-02T19:53:20.806874Z",
+    "type": "inseego_api_error",
+    "data": {
+      "error": "404 <!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,minimum-scale=1,initial-scale=1\"><link href=\"/style"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:54:07.246757Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:54:07.529417Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434847
+    }
+  },
+  {
+    "ts": "2025-10-02T19:54:16.607801Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434856
+    }
+  },
+  {
+    "ts": "2025-10-02T19:55:07.447873Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:55:07.710616Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434907
+    }
+  },
+  {
+    "ts": "2025-10-02T19:55:17.328917Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434917
+    }
+  },
+  {
+    "ts": "2025-10-02T19:56:07.393889Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434967
+    }
+  },
+  {
+    "ts": "2025-10-02T19:56:07.410751Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:56:17.920902Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759434977
+    }
+  },
+  {
+    "ts": "2025-10-02T19:57:07.859768Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:57:08.160950Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435028
+    }
+  },
+  {
+    "ts": "2025-10-02T19:57:18.472076Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435038
+    }
+  },
+  {
+    "ts": "2025-10-02T19:58:07.562207Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:58:07.673899Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435087
+    }
+  },
+  {
+    "ts": "2025-10-02T19:58:12.386619Z",
+    "type": "sim_monitor",
+    "data": {
+      "status": "no_active_sim"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:58:19.316069Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435099
+    }
+  },
+  {
+    "ts": "2025-10-02T19:58:25.215381Z",
+    "type": "inseego_api_error",
+    "data": {
+      "error": "404 <!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,minimum-scale=1,initial-scale=1\"><link href=\"/style"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:59:07.217193Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T19:59:07.478013Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435147
+    }
+  },
+  {
+    "ts": "2025-10-02T19:59:19.966225Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435159
+    }
+  },
+  {
+    "ts": "2025-10-02T20:00:07.193894Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:00:07.386323Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435207
+    }
+  },
+  {
+    "ts": "2025-10-02T20:00:20.505161Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435220
+    }
+  },
+  {
+    "ts": "2025-10-02T20:01:07.765212Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:01:07.798175Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435267
+    }
+  },
+  {
+    "ts": "2025-10-02T20:01:21.323554Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435281
+    }
+  },
+  {
+    "ts": "2025-10-02T20:02:07.391383Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:02:07.698298Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435327
+    }
+  },
+  {
+    "ts": "2025-10-02T20:02:22.063399Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435342
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:07.463610Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:07.773912Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435387
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:12.394856Z",
+    "type": "sim_monitor",
+    "data": {
+      "status": "no_active_sim"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:12.468535Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:12.533199Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435392
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:17.247051Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:17.409386Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435397
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:22.328471Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:22.549661Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435402
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:22.655429Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435402
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:27.240751Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:27.499566Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435407
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:29.505805Z",
+    "type": "inseego_api_error",
+    "data": {
+      "error": "404 <!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,minimum-scale=1,initial-scale=1\"><link href=\"/style"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:32.327629Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:32.524865Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435412
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:37.240664Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:37.461594Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435417
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:39.544878Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:39.553666Z",
+    "type": "modem_retry",
+    "data": {
+      "attempt": 1
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:42.245183Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:42.388906Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435422
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:44.870761Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:44.879551Z",
+    "type": "modem_retry",
+    "data": {
+      "attempt": 2
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:47.532947Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:47.697908Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435427
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:50.213169Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:50.224965Z",
+    "type": "modem_retry",
+    "data": {
+      "attempt": 3
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:52.210705Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:52.465821Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435432
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:55.529215Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:55.541125Z",
+    "type": "modem_retry",
+    "data": {
+      "attempt": 4
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:57.224543Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:03:57.443850Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435437
+    }
+  },
+  {
+    "ts": "2025-10-02T20:04:00.869220Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:04:00.878159Z",
+    "type": "modem_retry",
+    "data": {
+      "attempt": 5
+    }
+  },
+  {
+    "ts": "2025-10-02T20:04:02.375134Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:04:02.623891Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435442
+    }
+  },
+  {
+    "ts": "2025-10-02T20:04:05.891619Z",
+    "type": "modem_api_failover",
+    "data": {
+      "message": "API failed after 5 attempts, will retry in 15 min"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:04:07.239639Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:04:07.468793Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435447
+    }
+  },
+  {
+    "ts": "2025-10-02T20:04:23.588227Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435463
+    }
+  },
+  {
+    "ts": "2025-10-02T20:05:07.514186Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:05:07.689391Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435507
+    }
+  },
+  {
+    "ts": "2025-10-02T20:05:24.591750Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435524
+    }
+  },
+  {
+    "ts": "2025-10-02T20:06:07.610572Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:06:07.795550Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435567
+    }
+  },
+  {
+    "ts": "2025-10-02T20:06:25.345064Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435585
+    }
+  },
+  {
+    "ts": "2025-10-02T20:07:07.642537Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:07:07.729981Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435627
+    }
+  },
+  {
+    "ts": "2025-10-02T20:07:26.156367Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435646
+    }
+  },
+  {
+    "ts": "2025-10-02T20:08:07.540261Z",
+    "type": "modem_api_error",
+    "data": {
+      "error": "404 Client Error: Not Found for url: https://connect-api.inseego.com/tenants/smanley@manleysolutions.com/devices"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:08:07.799380Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435687
+    }
+  },
+  {
+    "ts": "2025-10-02T20:08:11.479557Z",
+    "type": "shutdown",
+    "data": {
+      "signal": 15
+    }
+  },
+  {
+    "ts": "2025-10-02T20:08:11.730423Z",
+    "type": "startup",
+    "data": {
+      "detail": "CSA Central Station Appliance startup",
+      "port": 8080
+    }
+  },
+  {
+    "ts": "2025-10-02T20:08:11.736141Z",
+    "type": "startup",
+    "data": {
+      "detail": "CSA Central Station Appliance startup",
+      "port": 8080
+    }
+  },
+  {
+    "ts": "2025-10-02T20:08:11.751009Z",
+    "type": "sim_monitor",
+    "data": {
+      "status": "no_active_sim"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:08:12.316374Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435692
+    }
+  },
+  {
+    "ts": "2025-10-02T20:08:15.412190Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435695
+    }
+  },
+  {
+    "ts": "2025-10-02T20:08:16.578518Z",
+    "type": "inseego_api_error",
+    "data": {
+      "error": "404 <!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,minimum-scale=1,initial-scale=1\"><link href=\"/style"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:08:16.605107Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435696
+    }
+  },
+  {
+    "ts": "2025-10-02T20:08:21.601734Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435701
+    }
+  },
+  {
+    "ts": "2025-10-02T20:08:26.993450Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435706
+    }
+  },
+  {
+    "ts": "2025-10-02T20:08:31.769292Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435711
+    }
+  },
+  {
+    "ts": "2025-10-02T20:08:37.555701Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435717
+    }
+  },
+  {
+    "ts": "2025-10-02T20:08:42.557835Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435722
+    }
+  },
+  {
+    "ts": "2025-10-02T20:08:47.577721Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435727
+    }
+  },
+  {
+    "ts": "2025-10-02T20:08:52.437712Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435732
+    }
+  },
+  {
+    "ts": "2025-10-02T20:08:57.561817Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435737
+    }
+  },
+  {
+    "ts": "2025-10-02T20:09:02.721786Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435742
+    }
+  },
+  {
+    "ts": "2025-10-02T20:09:07.517700Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435747
+    }
+  },
+  {
+    "ts": "2025-10-02T20:09:12.547104Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435752
+    }
+  },
+  {
+    "ts": "2025-10-02T20:09:12.760053Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435752
+    }
+  },
+  {
+    "ts": "2025-10-02T20:09:17.424601Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435757
+    }
+  },
+  {
+    "ts": "2025-10-02T20:09:22.528668Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435762
+    }
+  },
+  {
+    "ts": "2025-10-02T20:09:27.554816Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435767
+    }
+  },
+  {
+    "ts": "2025-10-02T20:09:32.579967Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435772
+    }
+  },
+  {
+    "ts": "2025-10-02T20:10:07.791041Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435807
+    }
+  },
+  {
+    "ts": "2025-10-02T20:10:13.345019Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435813
+    }
+  },
+  {
+    "ts": "2025-10-02T20:11:07.430819Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435867
+    }
+  },
+  {
+    "ts": "2025-10-02T20:11:13.926911Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435873
+    }
+  },
+  {
+    "ts": "2025-10-02T20:12:07.608503Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435927
+    }
+  },
+  {
+    "ts": "2025-10-02T20:12:14.428801Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435934
+    }
+  },
+  {
+    "ts": "2025-10-02T20:13:07.962942Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435987
+    }
+  },
+  {
+    "ts": "2025-10-02T20:13:11.763297Z",
+    "type": "sim_monitor",
+    "data": {
+      "status": "no_active_sim"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:13:15.037780Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759435995
+    }
+  },
+  {
+    "ts": "2025-10-02T20:13:21.637143Z",
+    "type": "inseego_api_error",
+    "data": {
+      "error": "404 <!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,minimum-scale=1,initial-scale=1\"><link href=\"/style"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:14:07.944106Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759436047
+    }
+  },
+  {
+    "ts": "2025-10-02T20:14:15.633993Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759436055
+    }
+  },
+  {
+    "ts": "2025-10-02T20:15:07.554429Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759436107
+    }
+  },
+  {
+    "ts": "2025-10-02T20:15:16.188241Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759436116
+    }
+  },
+  {
+    "ts": "2025-10-02T20:16:07.826030Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759436167
+    }
+  },
+  {
+    "ts": "2025-10-02T20:16:16.764685Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759436176
+    }
+  },
+  {
+    "ts": "2025-10-02T20:17:07.434795Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759436227
+    }
+  },
+  {
+    "ts": "2025-10-02T20:17:17.350570Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759436237
+    }
+  },
+  {
+    "ts": "2025-10-02T20:18:07.501655Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759436287
+    }
+  },
+  {
+    "ts": "2025-10-02T20:18:11.773571Z",
+    "type": "sim_monitor",
+    "data": {
+      "status": "no_active_sim"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:18:17.973825Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759436297
+    }
+  },
+  {
+    "ts": "2025-10-02T20:18:26.509349Z",
+    "type": "inseego_api_error",
+    "data": {
+      "error": "404 <!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,minimum-scale=1,initial-scale=1\"><link href=\"/style"
+    }
+  },
+  {
+    "ts": "2025-10-02T20:19:07.646146Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759436347
+    }
+  },
+  {
+    "ts": "2025-10-02T20:19:18.560861Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759436358
+    }
+  },
+  {
+    "ts": "2025-10-02T20:20:07.431269Z",
+    "type": "connectivity",
+    "data": {
+      "active": "eth0",
+      "reachable": true,
+      "targets": {
+        "https://api.telnyx.com/health": true,
+        "https://example.com/": true
+      },
+      "ts": 1759436407
+    }
+  }
+]

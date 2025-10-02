@@ -1,0 +1,20 @@
+[Unit]
+Description=CSA Central Station Service (Flask + Telemetry)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/CSA_Central_Station_Appliance
+Environment="PYTHONUNBUFFERED=1"
+ExecStart=/usr/bin/python3 /home/pi/CSA_Central_Station_Appliance/main.py
+Restart=on-failure
+RestartSec=5
+
+# ensure logs visible in journalctl
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
